@@ -49,6 +49,9 @@ html{scroll-behavior:smooth}
 .who ul{margin:30px 0 0;padding:0;list-style:none;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px}
 .who li{border-top:3px solid #009A44;padding-top:14px}.who li strong{display:block;font-size:60px;line-height:1;font-weight:800;letter-spacing:-.03em;color:#2B2945}.who li span{display:block;margin-top:8px;font-size:16px;line-height:1.35}
 @media (max-width:760px){.who{grid-template-columns:minmax(0,1fr);gap:26px;padding-top:48px;padding-bottom:48px}.who figure img{aspect-ratio:1/1;object-position:50% 12%}.who ul{gap:14px}.who li strong{font-size:46px}.who li span{font-size:15px}}
+@media (max-width:760px){.day{display:grid !important;grid-template-columns:minmax(0,1fr) !important;grid-auto-flow:row !important;grid-auto-columns:auto !important;gap:0 !important;overflow:visible !important}
+.day .hr{display:grid;grid-template-columns:82px minmax(0,1fr);gap:14px;align-items:baseline;padding:14px 0 !important;border-top-width:2px !important}.day .hr strong{font-size:22px !important}.day .hr span{margin-top:0 !important}}
+@media (max-width:400px){header>div{gap:12px !important}header>div>div:first-child{min-width:0}header>div>div:first-child>div{font-size:11px !important;white-space:normal !important}header a[href="#quote"]{padding:11px 13px !important;font-size:16px;flex:none}}
 #splash{position:fixed;inset:0;z-index:100;display:grid;place-items:center;background:#fff;color:#2B2945;animation:splash-out .4s 1.5s ease-in forwards}
 #splash img{display:block;width:min(300px,64vw);height:auto}#splash p{margin:12px 0 0;font:600 clamp(14px,4vw,19px)/1.2 'Schibsted Grotesk',sans-serif;text-align:center}
 #splash i{display:block;height:4px;margin-top:20px;background:#009A44;transform-origin:left;animation:splash-line 1.3s ease-out}
