@@ -1,6 +1,5 @@
 const all = (q) => [...document.querySelectorAll(q)];
 const fill = (q, text) => all(q).forEach((el) => { el.textContent = text; });
-fill('[data-company]', DETAILS.company);
 fill('[data-phone]', DETAILS.phone);
 fill('[data-email]', DETAILS.email);
 fill('[data-address]', DETAILS.address);
@@ -31,7 +30,7 @@ const val = (id) => document.getElementById(id).value.trim();
 function send(form, lines) {
   const status = form.querySelector('.status');
   const to = DETAILS.whatsapp.replace(/\D/g, '');
-  if (!to) { status.textContent = 'This is a sample site, so requests are not sent yet.'; return; }
+  if (!to) { status.textContent = 'This is a preview, so requests are not sent yet.'; return; }
   const url = 'https://wa.me/' + to + '?text=' + encodeURIComponent(lines.join('\n'));
   if (!window.open(url, '_blank')) location.href = url;
   status.textContent = 'WhatsApp is opening. Press send there to finish.';
