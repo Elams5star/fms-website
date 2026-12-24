@@ -21,6 +21,33 @@ all('.pick').forEach((b) => b.addEventListener('click', () => {
   document.getElementById('quote-button').textContent = n ? 'Get a quote for ' + n + (n === 1 ? ' service' : ' services') : 'Get a quote';
 }));
 
+// On phones the services are a swipe row: arrows and counter
+const row = document.getElementById('service-row');
+const cards = [...row.children];
+const prev = document.getElementById('service-prev');
+const next = document.getElementById('service-next');
+const atEnd = () => row.scrollLeft + row.clientWidth >= row.scrollWidth - 4;
+function current() {
+  if (row.scrollLeft > 4 && atEnd()) return cards.length - 1;
+  const x = cards.map((c) => Math.abs(c.offsetLeft - cards[0].offsetLeft - row.scrollLeft));
+  return x.indexOf(Math.min(...x));
+}
+function showCount() {
+  const i = current();
+  document.getElementById('service-count').textContent = (i + 1) + ' of ' + cards.length;
+  prev.disabled = i === 0;
+  next.disabled = i === cards.length - 1;
+}
+function go(step) {
+  const c = cards[Math.max(0, Math.min(cards.length - 1, current() + step))];
+  row.scrollTo({ left: c.offsetLeft - cards[0].offsetLeft, behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth' });
+}
+prev.addEventListener('click', () => go(-1));
+next.addEventListener('click', () => go(1));
+row.addEventListener('scroll', showCount, { passive: true });
+addEventListener('resize', showCount);
+showCount();
+
 // Both forms open WhatsApp with the message already typed
 const val = (id) => document.getElementById(id).value.trim();
 function send(form, lines) {
