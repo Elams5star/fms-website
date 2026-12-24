@@ -32,7 +32,7 @@ html{scroll-behavior:smooth}
 .pick.add{margin-top:auto;align-self:flex-start;padding:9px 18px;font-weight:700}
 .pick[aria-pressed=true]{background:#2B2945;color:#fff}
 .clients{margin:32px 0 0;padding:0;list-style:none;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:32px 24px}
-.shots3{display:grid;grid-template-columns:2fr 1fr;grid-template-rows:repeat(2,minmax(0,1fr));gap:6px;height:220px}.nopic{display:grid;grid-template:1fr/1fr;place-items:center;border-radius:10px;background:#DDEFE4;color:#007F3A}.nopic svg{width:92px;height:92px}.shots3 img{display:block;width:100%;height:100%;object-fit:cover;border-radius:10px;background:#D9DFEA}.shots3 img:first-child{grid-row:1/3}.shots3 img:only-child{grid-column:1/3;object-position:50% 70%}
+.shots3{display:grid;grid-template-columns:2fr 1fr;grid-template-rows:repeat(2,minmax(0,1fr));gap:6px;height:220px}.nopic{display:grid;grid-template:1fr/1fr;place-items:center;border-radius:10px;background:#DDEFE4;color:#007F3A}.nopic svg{width:92px;height:92px}.nopic{position:relative;overflow:hidden}.nopic iframe{position:absolute;left:0;top:0;width:142.86%;height:142.86%;border:0;transform:scale(.7);transform-origin:0 0}.shots3 img{display:block;width:100%;height:100%;object-fit:cover;border-radius:10px;background:#D9DFEA}.shots3 img:first-child{grid-row:1/3}.shots3 img:only-child{grid-column:1/3;object-position:50% 70%}
 .clients h3{margin:20px 0 4px;font-size:21px;line-height:1.2;font-weight:700;letter-spacing:-.015em}.clients p{margin:0;font-size:17px;color:#565572}
 .clients-next{margin-top:40px;padding-top:26px;border-top:3px solid #009A44;display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:18px 40px}.clients-next p{flex:1 1 320px;margin:0;max-width:34em;font-size:19px}
 .clients-next a{min-height:50px;box-sizing:border-box;padding:12px 22px;border-radius:6px;background:#007F3A;color:#fff;font-weight:700;text-decoration:none}
@@ -41,7 +41,7 @@ html{scroll-behavior:smooth}
 .places .lead{margin:12px 0 0;max-width:48em;font-size:19px;color:#565572}.places ul{margin:32px 0 0;padding:0;list-style:none;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:32px 24px}
 .places img{display:block;width:100%;height:290px;object-fit:cover;border-radius:10px;background:#D9DFEA}.places h3{margin:18px 0 6px;font-size:23px;line-height:1.2;font-weight:700;letter-spacing:-.015em}.places li p{margin:0;font-size:17px;line-height:1.45;color:#565572}
 @media (max-width:1000px){.clients,.places ul{grid-template-columns:repeat(2,minmax(0,1fr))}}
-@media (max-width:760px){.places{padding-top:48px;padding-bottom:48px}.places ul{gap:26px 14px;margin-top:22px}.places img{height:170px}.places h3{margin-top:12px;font-size:20px}.places li p{font-size:16px}.nopic{height:150px !important}.clients{grid-template-columns:minmax(0,1fr);gap:32px;margin-top:22px}.shots3{height:240px}.clients-next{margin-top:32px}}
+@media (max-width:760px){.places{padding-top:48px;padding-bottom:48px}.places ul{gap:26px 14px;margin-top:22px}.places img{height:170px}.places h3{margin-top:12px;font-size:20px}.places li p{font-size:16px}.clients{grid-template-columns:minmax(0,1fr);gap:32px;margin-top:22px}.shots3{height:240px}.clients-next{margin-top:32px}}
 .who{max-width:1160px;margin:0 auto;padding:84px clamp(20px,4vw,40px);display:grid;grid-template-columns:minmax(0,4fr) minmax(0,7fr);gap:64px;align-items:center}
 .who figure{margin:0}.who figure img{display:block;width:100%;height:auto;aspect-ratio:4/5;object-fit:cover;object-position:50% 20%;border-radius:12px}
 .who figcaption{margin-top:14px}.who figcaption strong{display:block;font-size:22px;line-height:1.25}.who figcaption span{font-weight:600;color:#007F3A}
@@ -177,8 +177,8 @@ html{scroll-behavior:smooth}
 <h3>Nahar Grandeur Owners Association</h3><p>Sholinganallur, Chennai. Built by Nahar Foundations Pvt. Ltd.</p></li>
 <li><div class="shots3"><img loading="lazy" src="images/sobha.jpg" alt="Sobha villa community: a paved street lined with two-storey villas"></div>
 <h3>Sobha Developers Ltd.</h3><p>Villa community</p></li>
-<li><div class="shots3 nopic"><svg aria-hidden="true" viewBox="0 0 96 96" fill="none" stroke="currentColor" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"><path d="M10 86h76M20 86V22h56v64M40 86V68h16v18M31 50h6M45 50h6M59 50h6M31 60h6M59 60h6M48 28v14M41 35h14"/></svg></div>
-<h3>Jawahar Hospital</h3><p>Tambaram, Chennai</p></li></ul>
+<li><div class="shots3 nopic"><svg aria-hidden="true" viewBox="0 0 96 96" fill="none" stroke="currentColor" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"><path d="M10 86h76M20 86V22h56v64M40 86V68h16v18M31 50h6M45 50h6M59 50h6M31 60h6M59 60h6M48 28v14M41 35h14"/></svg><iframe loading="lazy" title="Jawahar Hospital, Tambaram, on Google Street View" src="https://www.google.com/maps/embed?pb=!4v1798113348102!6m8!1m7!1sajiOQWaS32uf36ENTynHpg!2m2!1d12.93343359478046!2d80.12307153604321!3f318!4f35!5f0.7820865974627469" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe></div>
+<h3>Jawahar Hospital</h3><p>No. 1, Lutheran Church Street, Kadaperi, Tambaram</p></li></ul>
 <div class="clients-next"><p>We can plan and run the full team, from a single building to a community with many towers, a clubhouse and wide gardens.</p><a href="#quote">Get a quote</a></div>
 
 </div></section>
