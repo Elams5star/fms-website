@@ -8,6 +8,7 @@
 <!-- Hides the site from Google. Delete the next line when the real apartments are in. -->
 <meta name="robots" content="noindex">
 <link rel="icon" href="images/icon.png" type="image/png">
+<link rel="preload" as="image" href="images/idream-dark.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@400..800&display=swap">
@@ -30,11 +31,25 @@ html{scroll-behavior:smooth}
 .pick{min-height:46px;padding:9px 16px;border-radius:6px;border:2px solid #2B2945;background:#fff;color:#2B2945;font-size:16px;font-weight:600}
 .pick.add{margin-top:auto;align-self:flex-start;padding:9px 18px;font-weight:700}
 .pick[aria-pressed=true]{background:#2B2945;color:#fff}
+.who{max-width:1160px;margin:0 auto;box-sizing:border-box;padding:84px clamp(20px,4vw,40px);display:grid;grid-template-columns:minmax(0,4fr) minmax(0,7fr);gap:64px;align-items:center}
+.who figure{margin:0}.who figure img{display:block;width:100%;height:auto;aspect-ratio:4/5;object-fit:cover;object-position:50% 20%;border-radius:12px}
+.who figcaption{margin-top:14px}.who figcaption strong{display:block;font-size:22px;line-height:1.25}.who figcaption span{font-weight:600;color:#007F3A}
+.who h2{margin:0 0 16px;font-size:clamp(32px,3.6vw,44px);line-height:1.12;font-weight:700;letter-spacing:-.02em}
+.who p{margin:0 0 14px;max-width:38em;color:#565572}.who .lead{font-size:21px;line-height:1.45;font-weight:600;color:#211F38}
+.who ul{margin:30px 0 0;padding:0;list-style:none;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px}
+.who li{border-top:3px solid #009A44;padding-top:14px}.who li strong{display:block;font-size:60px;line-height:1;font-weight:800;letter-spacing:-.03em;color:#2B2945}.who li span{display:block;margin-top:8px;font-size:16px;line-height:1.35}
+@media (max-width:760px){.who{grid-template-columns:minmax(0,1fr);gap:26px;padding-top:48px;padding-bottom:48px}.who figure img{aspect-ratio:1/1;object-position:50% 12%}.who ul{gap:14px}.who li strong{font-size:46px}.who li span{font-size:15px}}
+#splash{position:fixed;inset:0;z-index:100;display:grid;place-items:center;background:#fff;color:#2B2945;animation:splash-out .4s 1.5s ease-in forwards}
+#splash img{display:block;width:min(300px,64vw);height:auto}#splash p{margin:12px 0 0;font:600 clamp(14px,4vw,19px)/1.2 'Schibsted Grotesk',sans-serif;text-align:center}
+#splash i{display:block;height:4px;margin-top:20px;background:#009A44;transform-origin:left;animation:splash-line 1.3s ease-out}
+@keyframes splash-out{to{opacity:0;visibility:hidden}}@keyframes splash-line{from{transform:scaleX(0)}}
+@media (prefers-reduced-motion:reduce){#splash{animation-duration:.01s;animation-delay:.9s}#splash i{animation:none}}
+@media print{#splash{display:none}}
 .shots{grid-area:pic;display:grid;grid-template-columns:3fr 2fr;grid-template-rows:repeat(2,minmax(0,1fr));gap:12px;height:480px}
 .shots img{width:100%;height:100%;object-fit:cover;border-radius:10px;background:#D9DFEA}.shots img:first-child{grid-row:1/3}
 .svcs{grid-template-columns:repeat(3,minmax(0,1fr))}.svc{grid-template-columns:minmax(0,1fr);grid-template-rows:220px 1fr}.pic{background:#D9DFEA}.pic img{display:block;width:100%;height:100%;object-fit:cover}
 .tag{position:absolute;left:10px;top:10px;padding:3px 10px;border-radius:5px;background:#fff;font-size:14px;font-weight:700}
-@media (max-width:1040px){.nav{display:none !important}}
+@media (max-width:1120px){.nav{display:none !important}}
 @media (max-width:1000px){.svcs{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media (max-width:760px){.shots{height:290px;gap:8px}.svc{grid-template-rows:190px 1fr}}
 .swipe{display:none}
@@ -44,12 +59,13 @@ html{scroll-behavior:smooth}
 </style>
 </head>
 <body>
-<p class="sample" id="sample-note">Preview website. The apartments and photos shown are samples.</p>
+<div id="splash" aria-hidden="true"><div><img src="images/idream-dark.png" alt="" width="720" height="219"><p>Integrated Facility Management</p><i></i></div></div>
+<p class="sample" id="sample-note">Preview website. The apartments and stock photos shown are samples.</p>
 <div style="font-family: 'Schibsted Grotesk', sans-serif; font-size: 17px; line-height: 1.5; color: #211F38; background: #FFFFFF">
 
 <header style="border-bottom: 1px solid #D5DAE5"><div style="max-width: 1160px; margin: 0 auto; padding-left: clamp(20px, 4vw, 40px); padding-right: clamp(20px, 4vw, 40px); padding-top: 14px; padding-bottom: 14px; display: flex; align-items: center; justify-content: space-between; gap: 20px">
 <div><img src="images/idream-dark.png" alt="iDream" width="720" height="219" style="display: block; height: 34px; width: auto"><div style="margin-top: 5px; font-size: 13px; line-height: 1.2; font-weight: 600; color: #2B2945; white-space: nowrap">Integrated Facility Management</div></div>
-<nav class="nav" style="display: flex; gap: 22px; font-weight: 500"><a href="#services" style="color: #211F38; text-decoration: none">Services</a><a href="#communities" style="color: #211F38; text-decoration: none">Our communities</a><a href="#day" style="color: #211F38; text-decoration: none">A day at your site</a><a href="#start" style="color: #211F38; text-decoration: none">How we start</a><a href="#faq" style="color: #211F38; text-decoration: none">Questions</a></nav>
+<nav class="nav" style="display: flex; gap: 22px; font-weight: 500"><a href="#who" style="color: #211F38; text-decoration: none">Who we are</a><a href="#services" style="color: #211F38; text-decoration: none">Services</a><a href="#communities" style="color: #211F38; text-decoration: none">Our communities</a><a href="#start" style="color: #211F38; text-decoration: none">How we start</a><a href="#faq" style="color: #211F38; text-decoration: none">Questions</a></nav>
 <div style="display: flex; align-items: center; gap: 20px"><a data-phone href="tel:+919840759005" class="tel" style="font-weight: 700; color: #211F38; text-decoration: none; white-space: nowrap">+91 98407 59005</a><a href="#quote" style="min-height: 46px; box-sizing: border-box; padding: 10px 18px; background: #2B2945; color: #FFFFFF; border-radius: 6px; font-weight: 600; text-decoration: none; white-space: nowrap">Get a quote</a></div>
 </div></header>
 
@@ -71,6 +87,14 @@ html{scroll-behavior:smooth}
 </section>
 
 <section style="background: #2B2945; color: #FFFFFF; border-top: 6px solid #009A44"><ul class="vals" style="max-width: 1160px; margin: 0 auto; padding-left: clamp(20px, 4vw, 40px); padding-right: clamp(20px, 4vw, 40px); margin-top: 0; margin-bottom: 0; list-style: none; padding-top: 28px; padding-bottom: 28px"><li style="display: flex; align-items: center; gap: 14px; font-size: 19px; line-height: 1.25; font-weight: 700"><svg aria-hidden="true" width="44" height="44" viewBox="0 0 48 48" fill="none" stroke="#FFFFFF" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" style="flex: 0 0 auto"><path d="M6 42h36M18 42V8h12v34M8 42V24h10M30 20h10v22M24 14v2M24 21v2M24 28v2"/></svg>Integrated services</li><li style="display: flex; align-items: center; gap: 14px; font-size: 19px; line-height: 1.25; font-weight: 700"><svg aria-hidden="true" width="44" height="44" viewBox="0 0 48 48" fill="none" stroke="#FFFFFF" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" style="flex: 0 0 auto"><circle cx="24" cy="15" r="9"/><path d="M7 42q0-15 17-15t17 15zM18 28l6 8 6-8"/></svg>Trusted experts</li><li style="display: flex; align-items: center; gap: 14px; font-size: 19px; line-height: 1.25; font-weight: 700"><svg aria-hidden="true" width="44" height="44" viewBox="0 0 48 48" fill="none" stroke="#FFFFFF" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" style="flex: 0 0 auto"><path d="M24 5l16 6v12q0 13-16 20Q8 36 8 23V11z"/><path d="M17 23l5 5 9-10" stroke="#1DB35E"/></svg>Quality assured</li><li style="display: flex; align-items: center; gap: 14px; font-size: 19px; line-height: 1.25; font-weight: 700"><svg aria-hidden="true" width="44" height="44" viewBox="0 0 48 48" fill="none" stroke="#FFFFFF" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" style="flex: 0 0 auto"><path d="M10 38Q4 12 40 8q2 34-26 30"/><path d="M8 43Q14 26 29 19" stroke="#1DB35E"/></svg>Sustainable solutions</li></ul></section>
+
+<section id="who"><div class="who">
+<figure><img src="images/thanigaimalai.jpg" alt="R. Thanigaimalai, Managing Director of iDream" width="800" height="1000" loading="lazy"><figcaption><strong>R. Thanigaimalai</strong><span>Managing Director</span></figcaption></figure>
+<div class="who-text"><h2>Who we are</h2>
+<p class="lead">iDream is an integrated facility management company based in Semmanchery, Chennai, led by a Managing Director with 20 years of experience.</p>
+<p>Many apartment associations deal with one agency for guards, another for cleaning and a third for repairs. When something goes wrong, it is hard to know whom to call.</p>
+<p>We bring security, cleaning, maintenance, pest control and support staff under one team. Your association has one company to call, and that company answers for the work.</p>
+<ul><li><strong>20</strong><span>years of experience</span></li><li><strong>6</strong><span>services from one team</span></li><li><strong>1</strong><span>company to call for everything</span></li></ul></div></div></section>
 
 <section id="services" style="background: #F5F7FB"><div class="sec" style="max-width: 1160px; margin: 0 auto; padding-left: clamp(20px, 4vw, 40px); padding-right: clamp(20px, 4vw, 40px); padding-top: 76px; padding-bottom: 84px">
 <h2 style="margin: 0; font-size: clamp(32px, 3.6vw, 44px); line-height: 1.12; font-weight: 700; letter-spacing: -0.02em; text-wrap: balance">Our services</h2>
