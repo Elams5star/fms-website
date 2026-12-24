@@ -2,14 +2,10 @@ const all = (q) => [...document.querySelectorAll(q)];
 const fill = (q, text) => all(q).forEach((el) => { el.textContent = text; });
 fill('[data-phone]', DETAILS.phone);
 fill('[data-email]', DETAILS.email);
-fill('[data-address]', DETAILS.address);
-fill('[data-areas]', DETAILS.areas);
-if (DETAILS.detailsAreReal) {
-  document.getElementById('sample-note').remove();
-  const digits = DETAILS.phone.replace(/\D/g, '');
-  all('[data-phone]').forEach((el) => { el.href = 'tel:+' + (digits.length === 10 ? '91' + digits : digits); });
-  all('[data-email]').forEach((el) => { el.href = 'mailto:' + DETAILS.email; });
-}
+all('[data-address]').forEach((el) => { el.replaceChildren(...DETAILS.address.flatMap((line, i) => i ? [document.createElement('br'), line] : [line])); });
+all('[data-phone]').forEach((el) => { el.href = 'tel:' + DETAILS.phone.replace(/[^+\d]/g, ''); });
+all('[data-email]').forEach((el) => { el.href = 'mailto:' + DETAILS.email; });
+if (DETAILS.clientsAreReal) document.getElementById('sample-note').remove();
 
 // Choosing services: the service cards and the quote buttons stay in step
 const picked = new Set();
