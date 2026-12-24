@@ -47,7 +47,7 @@ row.addEventListener('scroll', showCount, { passive: true });
 addEventListener('resize', showCount);
 showCount();
 
-// Both forms open WhatsApp with the message already typed
+// The quote form opens WhatsApp with the message already typed
 const val = (id) => document.getElementById(id).value.trim();
 function send(form, lines) {
   const status = form.querySelector('.status');
@@ -57,10 +57,6 @@ function send(form, lines) {
   if (!window.open(url, '_blank')) location.href = url;
   status.textContent = 'WhatsApp is opening. Press send there to finish.';
 }
-document.getElementById('call-form').addEventListener('submit', (e) => {
-  e.preventDefault();
-  send(e.target, ['Please call me about facility management.', 'Name: ' + val('h1n'), 'Phone: ' + val('h1p'), 'Community or company: ' + val('h1c')]);
-});
 document.getElementById('quote-form').addEventListener('submit', (e) => {
   e.preventDefault();
   send(e.target, ['I would like a quote.', 'Community or company: ' + val('q1'), 'Flats or type of place: ' + val('q2'), 'Services: ' + ([...picked].map(nameOf).join(', ') || 'Not chosen yet'), 'Name: ' + val('q3'), 'Phone: ' + val('q4')]);
