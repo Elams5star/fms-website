@@ -31,12 +31,12 @@ html{scroll-behavior:smooth}
 .pick{min-height:46px;padding:9px 16px;border-radius:6px;border:2px solid #2B2945;background:#fff;color:#2B2945;font-size:16px;font-weight:600}
 .pick.add{margin-top:auto;align-self:flex-start;padding:9px 18px;font-weight:700}
 .pick[aria-pressed=true]{background:#2B2945;color:#fff}
-.big{margin-top:64px;padding-top:56px;border-top:1px solid #D5DAE5;display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:56px;align-items:center}
-.big h3{margin:0 0 14px;font-size:clamp(28px,3vw,36px);line-height:1.15;font-weight:700;letter-spacing:-.02em;text-wrap:balance}.big p{margin:0 0 18px;font-size:19px;color:#565572}
-.big ul{margin:0 0 26px;padding:0;list-style:none}.big li{padding:10px 0;border-top:1px solid #D5DAE5}
+.big{margin-top:32px;display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:56px;align-items:center}
+.big h3{margin:0 0 4px;font-size:clamp(25px,2.5vw,31px);line-height:1.18;font-weight:700;letter-spacing:-.02em;text-wrap:balance}.big p{margin:0 0 18px;font-size:19px;color:#565572}
+.big ul{margin:0 0 26px;padding:0;list-style:none}.big li{padding:20px 0 22px;border-top:3px solid #009A44}.big li span{font-size:18px;color:#565572}
 .big a{display:inline-block;min-height:50px;box-sizing:border-box;padding:12px 22px;border-radius:6px;background:#007F3A;color:#fff;font-weight:700;text-decoration:none}
 .big figure{margin:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.big img{display:block;width:100%;aspect-ratio:3/2;object-fit:cover;border-radius:10px;background:#D9DFEA}.big img:first-child{grid-column:1/3;aspect-ratio:16/9}.big figcaption{grid-column:1/3;font-size:15px;color:#565572}
-@media (max-width:1000px){.big{grid-template-columns:minmax(0,1fr);gap:28px;margin-top:44px;padding-top:40px}}
+@media (max-width:1000px){.big{grid-template-columns:minmax(0,1fr);gap:28px;margin-top:22px}}
 .who{max-width:1160px;margin:0 auto;box-sizing:border-box;padding:84px clamp(20px,4vw,40px);display:grid;grid-template-columns:minmax(0,4fr) minmax(0,7fr);gap:64px;align-items:center}
 .who figure{margin:0}.who figure img{display:block;width:100%;height:auto;aspect-ratio:4/5;object-fit:cover;object-position:50% 20%;border-radius:12px}
 .who figcaption{margin-top:14px}.who figcaption strong{display:block;font-size:22px;line-height:1.25}.who figcaption span{font-weight:600;color:#007F3A}
@@ -132,7 +132,7 @@ html{scroll-behavior:smooth}
 </div>
 </article>
 <article id="security" class="svc" style="border: 1px solid #D5DAE5; border-radius: 12px; overflow: hidden; background: #FFFFFF">
-<div class="pic"><img loading=lazy src="https://images.pexels.com/photos/35562107/pexels-photo-35562107.png?auto=compress&amp;cs=tinysrgb&amp;w=800" alt="Security guard in uniform at an entrance" style="object-position: 50% 18%"></div>
+<div class="pic"><img loading=lazy src="images/security-team.jpg" alt="iDream security team in uniform with ID cards" style="object-position: 50% 40%"></div>
 <div class="txt" style="padding: 24px 24px 22px; display: flex; flex-direction: column; min-width: 0">
 <h3 style="margin: 0; font-size: 26px; line-height: 1.15; font-weight: 700; letter-spacing: -0.01em">Security services</h3>
 <p style="margin: 6px 0 14px; color: #565572">Guards at your gates and on patrol, day and night.</p>
@@ -159,42 +159,17 @@ html{scroll-behavior:smooth}
 </div>
 </article>
 </div>
-<div class="big"><div><h3>Ready for large communities</h3>
-<p>Many towers, hundreds of flats, a clubhouse and wide gardens. We can plan and run the full team for a community of this size.</p>
-<ul><li>Guards for every gate, in day and night shifts</li><li>A cleaning team for each tower</li><li>Gardeners for the lawns and common areas</li><li>One facility manager for the whole site</li></ul>
-<a href="#quote">Get a quote for your community</a></div>
-<figure><img loading="lazy" src="images/community-1.jpg" alt="White high-rise apartment towers behind a clubhouse and flower beds"><img loading="lazy" src="images/community-2.jpg" alt="Seven round apartment towers around a pool and lawns, seen from above"><img loading="lazy" src="images/community-3.jpg" alt="Three apartment towers with palm trees and garden paths"><figcaption>Pictures show the kind of community we can serve.</figcaption></figure></div>
 </div></section>
 
 <section id="communities"><div class="sec" style="max-width: 1160px; margin: 0 auto; padding-left: clamp(20px, 4vw, 40px); padding-right: clamp(20px, 4vw, 40px); padding-top: 76px; padding-bottom: 84px">
 <h2 style="margin: 0; font-size: clamp(32px, 3.6vw, 44px); line-height: 1.12; font-weight: 700; letter-spacing: -0.02em; text-wrap: balance">Communities we look after</h2>
-<p style="margin: 12px 0 32px; font-size: 19px; max-width: 38em; color: #565572">Apartments where our team is working today, and what we do at each one.</p>
-<ul class="cl" tabindex="0" aria-label="Current communities" style="margin: 0; padding: 0; list-style: none">
-<li style="min-width: 0; position: relative"><span class="tag">Sample</span><img loading="lazy" src="https://images.pexels.com/photos/14043284/pexels-photo-14043284.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=800" alt="Sample picture of Marigold Heights" style="display: block; width: 100%; aspect-ratio: 3 / 2; object-fit: cover; border-radius: 10px">
-<h3 style="margin: 14px 0 0; font-size: 21px; line-height: 1.25; font-weight: 700">Marigold Heights</h3>
-<p style="margin: 2px 0 0; color: #565572">Velachery, 180 flats</p>
-<p style="margin: 8px 0 0; font-weight: 600; color: #2B2945">Security, cleaning, gardening</p></li>
-<li style="min-width: 0; position: relative"><span class="tag">Sample</span><img loading="lazy" src="https://images.pexels.com/photos/16110999/pexels-photo-16110999.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=800" alt="Sample picture of Blue Palm Towers" style="display: block; width: 100%; aspect-ratio: 3 / 2; object-fit: cover; border-radius: 10px">
-<h3 style="margin: 14px 0 0; font-size: 21px; line-height: 1.25; font-weight: 700">Blue Palm Towers</h3>
-<p style="margin: 2px 0 0; color: #565572">Sholinganallur, 420 flats</p>
-<p style="margin: 8px 0 0; font-weight: 600; color: #2B2945">Full team with facility manager</p></li>
-<li style="min-width: 0; position: relative"><span class="tag">Sample</span><img loading="lazy" src="https://images.pexels.com/photos/17082223/pexels-photo-17082223.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=800" alt="Sample picture of Tiled Roof Villas" style="display: block; width: 100%; aspect-ratio: 3 / 2; object-fit: cover; border-radius: 10px">
-<h3 style="margin: 14px 0 0; font-size: 21px; line-height: 1.25; font-weight: 700">Tiled Roof Villas</h3>
-<p style="margin: 2px 0 0; color: #565572">Tambaram, 36 flats</p>
-<p style="margin: 8px 0 0; font-weight: 600; color: #2B2945">Cleaning and maintenance</p></li>
-<li style="min-width: 0; position: relative"><span class="tag">Sample</span><img loading="lazy" src="https://images.pexels.com/photos/28304970/pexels-photo-28304970/free-photo-of-skyscraper.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=800" alt="Sample picture of Evening Star Residency" style="display: block; width: 100%; aspect-ratio: 3 / 2; object-fit: cover; border-radius: 10px">
-<h3 style="margin: 14px 0 0; font-size: 21px; line-height: 1.25; font-weight: 700">Evening Star Residency</h3>
-<p style="margin: 2px 0 0; color: #565572">Porur, 260 flats</p>
-<p style="margin: 8px 0 0; font-weight: 600; color: #2B2945">Security and cleaning</p></li>
-<li style="min-width: 0; position: relative"><span class="tag">Sample</span><img loading="lazy" src="https://images.pexels.com/photos/15497599/pexels-photo-15497599.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=800" alt="Sample picture of Teal Court" style="display: block; width: 100%; aspect-ratio: 3 / 2; object-fit: cover; border-radius: 10px">
-<h3 style="margin: 14px 0 0; font-size: 21px; line-height: 1.25; font-weight: 700">Teal Court</h3>
-<p style="margin: 2px 0 0; color: #565572">Adyar, 96 flats</p>
-<p style="margin: 8px 0 0; font-weight: 600; color: #2B2945">Pest control and support</p></li>
-<li style="min-width: 0; position: relative"><span class="tag">Sample</span><img loading="lazy" src="https://images.pexels.com/photos/11631278/pexels-photo-11631278.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=800" alt="Sample picture of Brick Lane Apartments" style="display: block; width: 100%; aspect-ratio: 3 / 2; object-fit: cover; border-radius: 10px">
-<h3 style="margin: 14px 0 0; font-size: 21px; line-height: 1.25; font-weight: 700">Brick Lane Apartments</h3>
-<p style="margin: 2px 0 0; color: #565572">Anna Nagar, 310 flats</p>
-<p style="margin: 8px 0 0; font-weight: 600; color: #2B2945">Full team with facility manager</p></li>
-</ul>
+<div class="big"><div><ul>
+<li><h3>Jain Housing &amp; Constructions Ltd.</h3><span>Chennai</span></li>
+<li><h3>Nahar Grandeur Owners Association</h3><span>Sholinganallur, Chennai. Built by Nahar Foundations Pvt. Ltd.</span></li></ul>
+<p>We can plan and run the full team for communities with many towers, a clubhouse and wide gardens.</p>
+<a href="#quote">Get a quote for your community</a></div>
+<figure><img loading="lazy" src="images/community-1.jpg" alt="White high-rise apartment towers behind a clubhouse and flower beds"><img loading="lazy" src="images/community-2.jpg" alt="Seven round apartment towers around a pool and lawns, seen from above"><img loading="lazy" src="images/community-3.jpg" alt="Three apartment towers with palm trees and garden paths"><figcaption>Jain Housing community</figcaption></figure></div>
+
 </div></section>
 
 <section id="day" style="background: #2B2945; color: #FFFFFF"><div class="sec" style="max-width: 1160px; margin: 0 auto; padding-left: clamp(20px, 4vw, 40px); padding-right: clamp(20px, 4vw, 40px); padding-top: 72px; padding-bottom: 80px">
