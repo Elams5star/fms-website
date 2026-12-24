@@ -4,5 +4,4 @@ const DETAILS = {
   whatsapp: "919840759005",   // 91 in front, no spaces
   email: "idthanigai912@gmail.com",
   address: ["No. 5521, 8th Avenue,", "TNHB, Semmanchery,", "Chennai - 600119"],
-  clientsAreReal: false       // change to true when the apartments shown are real
 };

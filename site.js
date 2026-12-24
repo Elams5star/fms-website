@@ -5,7 +5,6 @@ fill('[data-email]', DETAILS.email);
 all('[data-address]').forEach((el) => { el.replaceChildren(...DETAILS.address.flatMap((line, i) => i ? [document.createElement('br'), line] : [line])); });
 all('[data-phone]').forEach((el) => { el.href = 'tel:' + DETAILS.phone.replace(/[^+\d]/g, ''); });
 all('[data-email]').forEach((el) => { el.href = 'mailto:' + DETAILS.email; });
-if (DETAILS.clientsAreReal) document.getElementById('sample-note').remove();
 
 // Choosing services: the service cards and the quote buttons stay in step
 const picked = new Set();
