@@ -59,9 +59,9 @@ function send(form, lines) {
 }
 document.getElementById('call-form').addEventListener('submit', (e) => {
   e.preventDefault();
-  send(e.target, ['Please call me about facility management.', 'Name: ' + val('h1n'), 'Phone: ' + val('h1p'), 'Community: ' + val('h1c')]);
+  send(e.target, ['Please call me about facility management.', 'Name: ' + val('h1n'), 'Phone: ' + val('h1p'), 'Community or company: ' + val('h1c')]);
 });
 document.getElementById('quote-form').addEventListener('submit', (e) => {
   e.preventDefault();
-  send(e.target, ['I would like a quote for our community.', 'Community: ' + val('q1'), 'Number of flats: ' + val('q2'), 'Services: ' + ([...picked].map(nameOf).join(', ') || 'Not chosen yet'), 'Name: ' + val('q3'), 'Phone: ' + val('q4')]);
+  send(e.target, ['I would like a quote.', 'Community or company: ' + val('q1'), 'Flats or type of place: ' + val('q2'), 'Services: ' + ([...picked].map(nameOf).join(', ') || 'Not chosen yet'), 'Name: ' + val('q3'), 'Phone: ' + val('q4')]);
 });
